@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAT평가 만들기 — 서울여자대학교 X 풀리캠퍼스</title>
+<meta name="description" content="풀리캠퍼스 관리자에서 CAT평가를 만드는 방법. 평가 그룹 · 기본 정보 · 추천 세트 · 직접 구성까지 순서대로.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">서</span>
+      서울여자대학교
+      <span class="brand-sub">× 풀리캠퍼스 매뉴얼</span>
+    </a>
+    <nav class="topnav">
+      <a href="index.html">전체</a>
+      <a href="cat-create.html" class="on">CAT평가 만들기</a>
+      <a href="korean.html">한국어 사용법</a>
+      <a href="cat-student.html">학생 CAT평가 방법</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="images/hero/cat-create.png" alt="서울여자대학교 × 풀리캠퍼스 — CAT평가 만들기 기능 안내">
+</div>
+
+<div class="layout has-hero">
+
+  <aside class="toc">
+    <div class="toc-h">목차</div>
+    <a href="#s1">1. 관리 화면 들어가기</a>
+    <a href="#s2">2. CAT평가 화면 열기</a>
+    <a href="#s3">3. 평가 그룹 만들기</a>
+    <a href="#s4">4. 기본 정보 입력하기</a>
+    <a href="#s5">5. 구성 방식 고르기</a>
+    <a href="#s6">6. 추천 세트로 만들기</a>
+    <a href="#s7">7. 직접 구성으로 만들기</a>
+    <a href="#s8">8. 만든 평가 확인하기</a>
+    <a href="#s9">9. 결과 · 데이터 관리하기</a>
+    <a href="#s10">10. 자주 겪는 상황</a>
+    <a href="#s11">11. 체크리스트</a>
+  </aside>
+
+  <main>
+
+    <div class="page-head">
+      <span class="eyebrow">교수자용</span>
+      <h1>CAT평가 만들기</h1>
+      <p class="lede">
+        CAT평가는 <b>학생의 정·오답 결과에 따라 다음 문항이 다르게 출제되는 적응형 평가</b>입니다.
+        모든 학생이 같은 문제를 푸는 것이 아니라, 맞히면 더 어려운 문항이, 틀리면 더 쉬운 문항이 나오면서
+        학생마다 실제 수준을 찾아갑니다. 준비된 <b>추천 세트</b>로 몇 번의 클릭만에 만들 수도 있고,
+        출제 영역과 세부 유형을 <b>직접 구성</b>할 수도 있습니다.
+      </p>
+      <div class="pagemeta">
+        <span><b>접속</b> <code>admin.pulleycampus.com/login/swu</code></span>
+        <span><b>필요 권한</b> 관리자 · 교수님</span>
+        <span><b>작성 기준</b> 2026-08-24</span>
+      </div>
+    </div>
+
+    <section class="flow">
+      <div class="flow-h">전체 흐름</div>
+      <div class="flow-row">
+        <div class="flow-step"><span class="n">1</span><div class="t">CAT평가 화면</div><div class="d">평가 → CAT평가</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">2</span><div class="t">평가 그룹</div><div class="d">연도별 묶음 지정</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">3</span><div class="t">기본 정보</div><div class="d">과목·기간·대상</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">4</span><div class="t">구성 방식</div><div class="d">추천 세트 / 직접</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">5</span><div class="t">영역 · 유형</div><div class="d">직접 구성일 때만</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">6</span><div class="t">만들기 완료</div><div class="d">목록에 진행 중</div></div>
+      </div>
+    </section>
+
+    <!-- ══════════ 1 ══════════ -->
+    <section class="doc" id="s1">
+      <div class="sec-h"><span class="sec-n">1</span><h2>관리 화면 들어가기</h2></div>
+
+      <p>
+        풀리캠퍼스는 <b>교수자·관리자가 쓰는 관리 화면</b>과 <b>학생이 응시하는 화면</b>이 서로 다른 주소를 씁니다.
+        CAT평가를 만드는 일은 전부 관리 화면에서 합니다.
+      </p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">구분</th><th style="width:38%">주소</th><th>하는 일</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>관리 화면</b><br><span class="opt">교수자 · 관리자</span></td>
+              <td><code><b>admin</b>.pulleycampus.com/login/<b>swu</b></code></td>
+              <td>평가 만들기 · 대상 지정 · 결과 확인 · 계정 관리</td>
+            </tr>
+            <tr>
+              <td><b>학생 화면</b><br><span class="opt">학생</span></td>
+              <td><code><b>app</b>.pulleycampus.com/login/<b>swu</b></code></td>
+              <td>CAT평가 응시 · 보고서 확인 · 보완학습</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">앞이 admin 인지 app 인지 확인하세요</span>
+        <p>
+          두 주소는 <b>맨 앞 한 단어만 다릅니다.</b> 교수자가 <code>app</code> 으로 들어가면 로그인이 되지 않습니다.
+          끝의 <b>/swu</b> 도 빠지면 서울여대 로그인 화면이 열리지 않습니다.
+        </p>
+      </div>
+
+      <h3>1-1. 로그인</h3>
+
+      <div class="note info">
+        <span class="lbl">교수자 계정</span>
+        <div class="tw" style="margin:10px 0 0">
+          <table>
+            <tbody>
+              <tr><td style="width:120px"><b>접속 주소</b></td><td><a href="https://admin.pulleycampus.com/login/swu"><code>https://admin.pulleycampus.com/login/swu</code></a></td></tr>
+              <tr><td><b>아이디</b></td><td><b>교번</b><code>@swu.ac.kr</code></td></tr>
+              <tr><td><b>비밀번호</b></td><td><b>교번</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="note todo">
+        <span class="lbl">비밀번호가 안 맞으면 관리자에게 초기화를 요청하세요</span>
+        <p>
+          계정을 어떻게 등록했느냐에 따라 초기 비밀번호가 다를 수 있습니다.
+          위 규칙으로 안 들어가지면 <b>교수·학습센터(관리자 계정)</b> 에 문의하면
+          <span class="path">운영 → 교수자 관리</span> 에서 <b>비밀번호를 초기화</b>해 줍니다.
+          초기화하면 <code>pulley1234</code> 로 로그인한 뒤 바로 바꾸면 됩니다.
+        </p>
+      </div>
+
+      <p>
+        로그인 후에는 좌측 사이드바 <span class="path">내 정보</span> 에서 비밀번호를 바꿀 수 있습니다.
+      </p>
+
+      <h3>1-2. 로그인 후 첫 화면</h3>
+      <p>
+        로그인하면 왼쪽에 검은색 세로 사이드바가 있는 콘솔이 열립니다.
+        사이드바 맨 위에 학교 로고와 <b>본인 이름·권한</b>이 표시되고, 그 아래로 메뉴가 이어집니다.
+      </p>
+
+      <figure>
+        <img src="images/cat-create/00-console.png" alt="풀리캠퍼스 관리자 콘솔 — 교수자 관리 화면과 좌측 사이드바">
+        <figcaption><b>관리자 콘솔 전체 모습.</b> 왼쪽 사이드바에 <span class="ui g">운영</span> <span class="ui g">메시지</span> <span class="ui g">평가</span> <span class="ui g">커뮤니티</span>가 있고, 그 아래 계약된 과목(<span class="ui g">수학</span> <span class="ui g">과학</span> <span class="ui g">국어</span> <span class="ui g">한국어</span>)이 이어집니다.</figcaption>
+      </figure>
+
+      <h3>1-3. 사이드바 메뉴 읽는 법</h3>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:120px">메뉴</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>내 정보</b></td><td>본인 계정의 이름·비밀번호 등을 바꾸는 곳</td></tr>
+            <tr><td><b>신고 &amp; 제안</b></td><td>오류 신고와 기능 제안</td></tr>
+            <tr><td><b>운영</b></td><td>교수자 관리, 학생 관리 등 계정·조직 관리</td></tr>
+            <tr><td><b>메시지</b></td><td>공지·안내 발송</td></tr>
+            <tr><td><b>평가</b> <span class="req">★</span></td><td><b>이 매뉴얼의 무대.</b> 진단평가 · CAT평가 · 서술형평가</td></tr>
+            <tr><td><b>커뮤니티</b></td><td>게시판</td></tr>
+            <tr><td><b>과목</b><br><span class="opt">수학 · 과학 · 국어 · 한국어</span></td><td>과목별 학습 콘텐츠. <b>학교가 계약한 과목만 표시</b>됩니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">담당 과목군이 곧 만들 수 있는 평가의 범위</span>
+        <p>
+          <span class="path">운영 → 교수자 관리</span> 에 등록된 <b>담당 과목</b>이 곧 그 교수자가 다룰 수 있는 과목입니다.
+          평가를 만들 때 <b>과목군</b>에서 원하는 과목이 보이지 않는다면 담당 과목 설정을 먼저 확인하세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 2 ══════════ -->
+    <section class="doc" id="s2">
+      <div class="sec-h"><span class="sec-n">2</span><h2>CAT평가 화면 열기</h2></div>
+
+      <p>사이드바의 <span class="ui g">평가</span> 를 누르면 세 가지가 펼쳐집니다. 그중 <b>CAT평가</b>를 선택합니다.</p>
+
+      <figure>
+        <img src="images/cat-create/01-menu.png" alt="사이드바 평가 메뉴 — 진단평가 / CAT평가 / 서술형평가">
+        <figcaption><b><span class="path">평가 → CAT평가</span></b>. 세 가지 평가는 성격이 서로 다릅니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">메뉴</th><th>성격</th></tr></thead>
+          <tbody>
+            <tr><td><b>진단평가</b></td><td>모든 학생이 같은 문항을 푸는 고정형 평가</td></tr>
+            <tr><td><b>CAT평가</b> <span class="req">★</span></td><td><b>적응형 평가.</b> 정·오답에 따라 다음 문항의 난이도가 달라짐</td></tr>
+            <tr><td><b>서술형평가</b></td><td>서술형 답안을 받는 평가</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2-1. CAT평가 관리 화면</h3>
+      <p>아직 만든 평가가 없으면 아래처럼 비어 있는 화면이 나옵니다.</p>
+
+      <figure>
+        <img src="images/cat-create/02-empty.png" alt="CAT평가 관리 — 첫 번째 CAT평가를 만들어 보세요 빈 화면">
+        <figcaption><b>비어 있는 CAT평가 관리 화면.</b> 가운데의 <span class="ui g">+ CAT평가 만들기</span> 또는 오른쪽 위 <span class="ui">+ CAT평가 만들기</span> 중 아무거나 눌러도 됩니다.</figcaption>
+      </figure>
+
+      <p>화면 위쪽 버튼들의 역할은 이렇습니다.</p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:170px">버튼</th><th>역할</th></tr></thead>
+          <tbody>
+            <tr><td><span class="ui g">⚙ 평가 그룹 설정</span></td><td>평가를 묶는 <b>그룹</b>을 만들고 관리 (→ <a href="#s3">3장</a>)</td></tr>
+            <tr><td><span class="ui">+ CAT평가 만들기</span></td><td>새 평가 만들기 시작</td></tr>
+            <tr><td><span class="ui g">📄 보고서 보기</span></td><td>선택한 평가의 결과 보고서</td></tr>
+            <tr><td><span class="ui g">↓ 응시 데이터</span></td><td>응시 기록 내려받기</td></tr>
+            <tr><td><span class="ui g">↓ 보완학습 데이터</span></td><td>응시 후 진행된 보완학습 기록 내려받기</td></tr>
+            <tr><td><span class="ui g">▭ 학생 화면 미리보기</span></td><td><b>학생에게 어떻게 보이는지</b>를 교수자가 미리 확인</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">데이터 관련 버튼은 평가를 고른 뒤에 켜집니다</span>
+        <p>
+          <span class="ui g">↓ 응시 데이터</span> 와 <span class="ui g">↓ 보완학습 데이터</span> 는 처음엔 흐리게 비활성 상태입니다.
+          왼쪽 위 드롭다운에서 <b>연도</b>와 <b>평가 그룹</b>을 고르고 평가를 선택해야 활성화됩니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 3 ══════════ -->
+    <section class="doc" id="s3">
+      <div class="sec-h"><span class="sec-n">3</span><h2>평가 그룹 만들기</h2></div>
+
+      <p>
+        <b>평가 그룹</b>은 여러 평가를 하나로 묶는 상자입니다.
+        예를 들어 <code>2026-2 기초학력 진단평가</code> 라는 그룹을 만들어 두고, 그 안에 수학·과학·국어 평가를 각각 넣습니다.
+        나중에 CAT평가 관리 목록에서 <b>연도 + 그룹</b>으로 걸러 볼 때 기준이 되므로, 학기 초에 한 번 만들어 두면 편합니다.
+      </p>
+
+      <div class="note warn">
+        <span class="lbl">평가 그룹은 평가를 만들기 전에 있어야 합니다</span>
+        <p>
+          평가 만들기 화면의 <b>맨 첫 항목</b>이 평가 그룹입니다. 아직 그룹이 하나도 없다면 여기서 바로 만들면 됩니다.
+        </p>
+      </div>
+
+      <h3>3-1. 그룹 선택 창 열기</h3>
+      <p>평가 만들기 화면에서 <b>평가 그룹</b> 오른쪽의 <span class="ui p">선택</span> 을 누릅니다.</p>
+
+      <figure>
+        <img src="images/cat-create/04-group-empty.png" alt="평가 그룹 선택 모달 — 평가 그룹이 없어요">
+        <figcaption><b>평가 그룹 선택 창.</b> 왼쪽 위에서 <b>연도</b>를 고르고, 오른쪽 위 <span class="ui">+ 평가 그룹 추가</span> 로 새로 만듭니다. 그룹이 없으면 아래 <span class="ui g">선택 완료</span> 는 눌리지 않습니다.</figcaption>
+      </figure>
+
+      <h3>3-2. 그룹 추가</h3>
+
+      <figure>
+        <img src="images/cat-create/05-group-add.png" alt="평가 그룹 추가 모달 — 평가 연도와 평가 그룹명 입력">
+        <figcaption><b>평가 그룹 추가 창.</b> <b>평가 연도</b>를 고르고 <b>평가 그룹명</b>을 입력한 뒤 <span class="ui">추가하기</span> 를 누릅니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">항목</th><th class="c" style="width:60px">필수</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><b>평가 연도</b></td><td class="c"><span class="req">●</span></td><td>목록에서 선택. 기본값은 올해</td></tr>
+            <tr><td><b>평가 그룹명</b></td><td class="c"><span class="req">●</span></td><td>직접 입력. 예) <code>2026-2 기초학력 진단평가</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">그룹명은 나중에 찾기 쉬운 이름으로</span>
+        <p>
+          평가 그룹명은 목록 필터에 그대로 나옵니다.
+          <b>학기 + 사업명</b> 형태(<code>2026-2 기초학력 진단평가</code>)로 지으면 학기가 쌓여도 찾기 쉽습니다.
+          <code>테스트</code>, <code>새 그룹</code> 같은 이름은 나중에 구분이 안 됩니다.
+        </p>
+      </div>
+
+      <p>추가하면 목록에 그룹이 생깁니다. 그 그룹을 고르고 <span class="ui">선택 완료</span> 를 누르면 평가 만들기 화면으로 돌아갑니다.</p>
+    </section>
+
+    <!-- ══════════ 4 ══════════ -->
+    <section class="doc" id="s4">
+      <div class="sec-h"><span class="sec-n">4</span><h2>기본 정보 입력하기</h2></div>
+
+      <p>평가가 <b>언제 · 누구에게 · 무슨 과목으로</b> 열릴지를 여기서 한 번에 정합니다.</p>
+
+      <figure>
+        <img src="images/cat-create/03-form-empty.png" alt="CAT평가 만들기 — 비어 있는 기본 정보 입력 폼">
+        <figcaption><b>비어 있는 상태의 기본 정보 폼.</b> 위에서부터 순서대로 채워 내려갑니다.</figcaption>
+      </figure>
+
+      <h3>4-1. 항목별 입력 규칙</h3>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:110px">항목</th><th class="c" style="width:56px">필수</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>평가 그룹</b></td><td class="c"><span class="req">●</span></td>
+              <td><span class="ui p">선택</span> 을 눌러 그룹을 고릅니다. 고른 뒤에는 버튼이 <span class="ui g">변경</span> 으로 바뀝니다. (→ <a href="#s3">3장</a>)</td>
+            </tr>
+            <tr>
+              <td><b>평가명</b></td><td class="c"><span class="req">●</span></td>
+              <td>기본값으로 <code>2026-08-24에 만든 CAT평가</code> 처럼 <b>오늘 날짜가 자동으로 들어가 있습니다.</b> <b>학생 화면에 그대로 보이는 이름</b>이므로 반드시 알아볼 수 있게 바꾸세요. 예) <code>2026-2 기초학력평가(수학)</code></td>
+            </tr>
+            <tr>
+              <td><b>평가 유형</b></td><td class="c"><span class="req">●</span></td>
+              <td>8가지 중 하나. 평가의 성격을 나타내는 분류입니다. (→ <a href="#t-type">아래</a>)</td>
+            </tr>
+            <tr>
+              <td><b>과목군</b></td><td class="c"><span class="req">●</span></td>
+              <td>큰 과목 갈래를 하나 고릅니다. <b>학교와 계약된 과목군만</b> 선택할 수 있습니다.</td>
+            </tr>
+            <tr>
+              <td><b>평가 과목</b></td><td class="c"><span class="req">●</span></td>
+              <td>과목명을 직접 입력합니다. 과목군보다 구체적인 이름을 씁니다. 예) 과목군 <code>수학</code> → 평가 과목 <code>수학</code>, <code>미적분학</code></td>
+            </tr>
+            <tr>
+              <td><b>시작 날짜</b></td><td class="c"><span class="req">●</span></td>
+              <td>달력에서 <b>날짜와 시각</b>을 함께 고릅니다. 이 시각이 되면 학생에게 열립니다.</td>
+            </tr>
+            <tr>
+              <td><b>종료 날짜</b></td><td class="c"><span class="req">●</span></td>
+              <td>이 시각이 지나면 자동으로 닫힙니다. 예) <code>2026-08-31 (월) 23:55</code></td>
+            </tr>
+            <tr>
+              <td><b>평가 대상</b></td><td class="c"><span class="req">●</span></td>
+              <td><span class="ui p">선택</span> 으로 응시할 학생을 지정합니다. 지정한 뒤에는 <code>7명</code> 처럼 인원수로 표시되고 버튼이 <span class="ui g">변경</span> 으로 바뀝니다.</td>
+            </tr>
+            <tr>
+              <td><b>개념 추천</b></td><td class="c"><span class="opt">—</span></td>
+              <td>토글. 응시 후 <b>AI가 부족한 영역의 개념학습을 추천</b>해 주는 기능입니다. (→ <a href="#t-concept">아래</a>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note stop">
+        <span class="lbl">대상을 비워 두면 아무도 응시할 수 없습니다</span>
+        <p>
+          평가를 만들었다고 해서 자동으로 학생에게 열리지 않습니다.
+          <b>평가 대상에 체크한 학생에게만</b> 그 평가가 보입니다.
+          "학생이 시험이 안 보인다고 한다" 는 문의는 대부분 대상 지정 누락입니다.
+        </p>
+      </div>
+
+      <h3 id="t-type">4-2. 평가 유형 8가지</h3>
+      <div class="chips">
+        <span class="on">성취도평가</span><span>단원평가</span><span>주간평가</span><span>월간평가</span>
+        <span>중간평가</span><span>기말평가</span><span>수행평가</span><span>형성평가</span>
+      </div>
+      <p>
+        기초학력 진단처럼 <b>학기 초에 전반적인 수준을 파악</b>하는 목적이라면 <b>성취도평가</b>가 무난합니다.
+        수업 중 특정 단원을 확인하려면 <b>단원평가</b>, 수업 중간중간 이해도를 보려면 <b>형성평가</b> 식으로 고르면 됩니다.
+      </p>
+
+      <h3>4-3. 과목군</h3>
+      <div class="chips">
+        <span class="on">수학</span><span>과학</span><span>한국어</span><span>국어</span><span>영어</span><span>일본어</span>
+        <span>의학/보건/체육</span><span>IT/소프트웨어</span><span>경영/경제/회계</span><span>사회</span><span>그외 과목</span>
+      </div>
+      <div class="note warn">
+        <span class="lbl">회색으로 눌리지 않는 과목군이 있다면</span>
+        <p>
+          학교와 <b>계약되지 않은 과목</b>입니다. 교수자 본인의 담당 과목 설정 문제일 수도 있으니
+          <span class="path">운영 → 교수자 관리</span> 에서 담당 과목을 먼저 확인하고,
+          그래도 안 되면 교수·학습센터를 통해 문의하세요.
+        </p>
+      </div>
+
+      <h3 id="t-concept">4-4. 개념 추천 토글</h3>
+
+      <div class="opts">
+        <div class="opt-card">
+          <div class="k">OFF</div>
+          <h4>진단만 합니다</h4>
+          <p>학생은 평가를 치르고 결과 보고서를 확인합니다. 보완학습 추천은 제공되지 않습니다.</p>
+        </div>
+        <div class="opt-card hl">
+          <div class="k">ON</div>
+          <h4>진단 + 보완학습</h4>
+          <p>응시 후 학생 화면에 <b>AI 추천 개념학습</b>이 열립니다. 부족한 영역을 바탕으로 학습할 개념이 추천되고, 학생이 추천 개념을 모두 학습하면 <b>학습완료인증서</b>를 받습니다.</p>
+        </div>
+      </div>
+
+      <figure>
+        <img src="images/cat-create/07-concept-on.png" alt="개념 추천 토글을 켠 상태 — 초록색">
+        <figcaption><b>개념 추천을 켠 상태.</b> 토글이 초록색이 되면 켜진 것입니다.</figcaption>
+      </figure>
+
+      <div class="note ok">
+        <span class="lbl">보완학습 프로그램으로 운영한다면 반드시 켜세요</span>
+        <p>
+          '진단 → 분석 → 맞춤 학습' 흐름으로 운영하거나, <b>인증서 발급</b>을 프로그램 이수 조건으로 삼는다면
+          이 토글이 켜져 있어야 합니다. 꺼 두면 학생 화면에 AI 추천 개념학습 자체가 나타나지 않습니다.
+        </p>
+      </div>
+
+      <h3>4-5. 채워진 모습</h3>
+
+      <figure>
+        <img src="images/cat-create/06-form-filled.png" alt="기본 정보를 모두 채운 CAT평가 만들기 폼">
+        <figcaption><b>모두 채운 모습.</b> 평가 그룹 <code>2026-2 기초학력 진단평가</code> · 평가명 <code>2026-2 기초학력평가(수학)</code> · 성취도평가 · 수학 · 8/24 00:00 ~ 8/31 23:55 · 대상 7명.</figcaption>
+      </figure>
+
+      <h3>4-6. 나중에 고칠 수 있는 것 · 없는 것</h3>
+      <p>화면 아래 안내문에 적혀 있는 내용입니다. <b>영역 구성만은 되돌릴 수 없으므로</b> 만들기 전에 확인하세요.</p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th>항목</th><th class="c" style="width:110px">시작 <b>전</b></th><th class="c" style="width:110px">시작 <b>후</b></th></tr></thead>
+          <tbody>
+            <tr><td>평가명 등 기본 정보</td><td class="c">가능</td><td class="c">가능</td></tr>
+            <tr><td>종료 날짜 변경</td><td class="c">가능</td><td class="c">가능</td></tr>
+            <tr><td>대상자 <b>추가</b></td><td class="c">가능</td><td class="c">가능</td></tr>
+            <tr><td><b>영역 구성 변경</b></td><td class="c">가능</td><td class="c"><span style="color:var(--red);font-weight:700">불가능</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">시작 날짜가 지나면 영역은 손댈 수 없습니다</span>
+        <p>
+          출제 영역·유형을 잘못 잡은 채 평가가 시작되면 고칠 방법이 없습니다.
+          <b>시작 날짜를 여유 있게 잡아 두고</b>, 영역 구성을 확정한 뒤 시작 시각을 당기는 방식이 안전합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 5 ══════════ -->
+    <section class="doc" id="s5">
+      <div class="sec-h"><span class="sec-n">5</span><h2>구성 방식 고르기</h2></div>
+
+      <p>기본 정보를 채우면 아래에 <b>평가 구성 방식을 선택해 주세요.</b> 영역이 나타납니다. 두 갈래 중 하나를 고릅니다.</p>
+
+      <figure>
+        <img src="images/cat-create/08-compose.png" alt="평가 구성 방식 선택 — 추천 세트로 빠르게 시작 / 원하는 대로 직접 구성">
+        <figcaption><b>구성 방식 선택.</b> 왼쪽은 준비된 <b>추천 세트</b>, 오른쪽은 <b>직접 구성</b>입니다.</figcaption>
+      </figure>
+
+      <div class="opts">
+        <div class="opt-card hl">
+          <div class="k">방법 A · 권장</div>
+          <h4>추천 세트로 빠르게 시작</h4>
+          <p><b>풀리캠퍼스가 과목별로 미리 구성해 둔 CAT평가</b>입니다. 어떤 영역을 어떤 비중으로 낼지가 이미 짜여 있어 클릭 한 번으로 끝납니다.</p>
+          <ul>
+            <li>영역 설계를 고민할 필요 없음</li>
+            <li>예상 문항 수·소요 시간이 표시됨</li>
+            <li>처음 만들거나 기초학력 진단이면 이쪽</li>
+          </ul>
+        </div>
+        <div class="opt-card">
+          <div class="k">방법 B</div>
+          <h4>원하는 대로 직접 구성</h4>
+          <p>교수님 수업에 맞춰 <b>출제할 영역과 세부 유형을 직접 고릅니다.</b> 진단 깊이도 조절할 수 있습니다.</p>
+          <ul>
+            <li>수업에서 다룬 단원만 골라 출제</li>
+            <li>영역을 2~12개까지 구성</li>
+            <li>전공 수업 연계·특정 단원 점검에 적합</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">어느 쪽을 고를지 헷갈린다면</span>
+        <p>
+          <b>학기 초 전체 수준 파악</b>이 목적이면 추천 세트,
+          <b>내 수업에서 다룬 범위만</b> 확인하고 싶으면 직접 구성입니다.
+          직접 구성을 고른 뒤에도 <span class="ui g">↩ 재선택</span> 으로 다시 추천 세트로 돌아갈 수 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 6 ══════════ -->
+    <section class="doc" id="s6">
+      <div class="sec-h"><span class="sec-n">6</span><h2>추천 세트로 만들기</h2></div>
+
+      <p>
+        왼쪽 <b>추천 세트로 빠르게 시작</b> 목록에서 원하는 세트를 고르기만 하면 됩니다.
+        각 카드에는 <b>예상 문항 수와 소요 시간</b>, 그리고 <b>포함된 영역</b>이 함께 표시됩니다.
+      </p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:140px">추천 세트</th><th style="width:150px">분량</th><th>포함 영역</th></tr></thead>
+          <tbody>
+            <tr><td><b>수학(상)/수학(하)</b></td><td>약 30문항 · 48분</td><td>다항식, 방정식과 부등식, 도형의 방정식 …</td></tr>
+            <tr><td><b>수1</b></td><td>약 15문항 · 24분</td><td>지수함수와 로그함수, 삼각함수, 수열</td></tr>
+            <tr><td><b>수2</b></td><td>약 15문항 · 24분</td><td>함수의 극한과 연속, 미분, 적분</td></tr>
+            <tr><td><b>수1/수2</b></td><td>약 30문항 · 48분</td><td>지수함수와 로그함수, 삼각함수, 수열, 함수의 극한 …</td></tr>
+            <tr><td><b>미적분학</b></td><td>약 15문항 · 24분</td><td>수열의 극한, 미분법, 적분법</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">추천 세트 목록은 과목군에 따라 달라집니다</span>
+        <p>
+          위 표는 <b>과목군을 수학으로 골랐을 때</b> 나오는 세트입니다.
+          과학·한국어 등 다른 과목군을 고르면 그 과목에 맞는 세트가 나옵니다.
+          목록은 스크롤해서 더 볼 수 있습니다.
+        </p>
+      </div>
+
+      <p>세트를 고른 다음 아래 <b>만들기</b> 버튼을 누르면 평가가 생성됩니다. → <a href="#s8">8장</a></p>
+    </section>
+
+    <!-- ══════════ 7 ══════════ -->
+    <section class="doc" id="s7">
+      <div class="sec-h"><span class="sec-n">7</span><h2>직접 구성으로 만들기</h2></div>
+
+      <p>
+        <b>직접 구성</b>을 고르면 <b>진단 깊이</b>와 <b>영역 구성</b> 두 부분이 나타납니다.
+        "몇 문제나 풀릴지"를 진단 깊이로 정하고, "무엇을 낼지"를 영역·유형으로 정한다고 생각하면 됩니다.
+      </p>
+
+      <figure>
+        <img src="images/cat-create/09-custom.png" alt="직접 구성 — 진단 깊이와 영역 구성">
+        <figcaption><b>직접 구성 화면.</b> 위쪽이 <b>진단 깊이</b>, 아래쪽이 <b>영역 구성</b>입니다. 기본값은 <b>표준 진단</b>이 선택되어 있습니다.</figcaption>
+      </figure>
+
+      <h3>7-1. 진단 깊이</h3>
+
+      <div class="opts">
+        <div class="opt-card">
+          <div class="k">얕게</div>
+          <h4>간단 진단</h4>
+          <p>핵심 개념만 빠르게 확인해요.</p>
+        </div>
+        <div class="opt-card hl">
+          <div class="k">기본값</div>
+          <h4>표준 진단</h4>
+          <p>일반적인 성취도 진단에 적합해요.</p>
+        </div>
+        <div class="opt-card">
+          <div class="k">깊게</div>
+          <h4>정밀 진단</h4>
+          <p>학습 격차를 세밀하게 파악해요.</p>
+        </div>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">깊을수록 정확하지만 오래 걸립니다</span>
+        <p>
+          정밀 진단은 문항을 더 많이 내서 수준을 촘촘히 잡아냅니다. 그만큼 <b>응시 시간이 길어집니다.</b>
+          수업 시간 안에 치러야 한다면 간단·표준 진단이, 방학 중 과제처럼 시간 여유가 있다면 정밀 진단이 맞습니다.
+          특별한 이유가 없다면 <b>표준 진단</b>으로 두세요.
+        </p>
+      </div>
+
+      <h3>7-2. 영역 구성</h3>
+      <p>
+        <b>영역</b>은 결과 보고서에서 학생의 강·약점을 나누는 단위입니다.
+        학생은 나중에 "다항식은 잘하는데 함수가 약하다" 식의 <b>영역별 성취도</b>를 보게 되므로,
+        영역을 어떻게 나누느냐가 곧 <b>보고서의 해상도</b>가 됩니다.
+      </p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:170px">규칙</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>영역 개수</b></td><td>최소 <b>2개</b> ~ 최대 <b>12개</b></td></tr>
+            <tr><td><b>영역명</b></td><td>직접 입력, 최대 45자</td></tr>
+            <tr><td><b>유형</b></td><td>영역마다 <span class="ui p">+ 유형 추가</span> 로 출제 범위를 지정</td></tr>
+            <tr><td><b>순서 바꾸기</b></td><td>왼쪽 <b>⣿</b> 손잡이를 끌어 순서 변경</td></tr>
+            <tr><td><b>영역 추가</b></td><td>아래 <span class="ui g">+ 영역 추가(2/12)</span> — 괄호는 <b>현재 개수 / 최대</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4>저성취자 평가 조기 종료</h4>
+      <p>
+        영역마다 붙어 있는 토글입니다. 켜 두면 <b>그 영역까지의 결과가 크게 낮은 학생은 남은 문항을 풀지 않고 평가를 끝냅니다.</b>
+        수준에 한참 못 미치는 문항을 계속 풀게 해 학생을 지치게 하는 상황을 막아 줍니다.
+      </p>
+      <div class="note warn">
+        <span class="lbl">마지막 영역에는 켤 수 없습니다</span>
+        <p>
+          마지막 영역은 뒤에 남은 문항이 없으므로 조기 종료 시점이 될 수 없습니다.
+          화면에도 <b>"마지막 영역은 조기 종료 시점으로 지정할 수 없어요."</b> 라고 표시됩니다.
+        </p>
+      </div>
+
+      <h3>7-3. 유형 선택</h3>
+      <p><span class="ui p">+ 유형 추가</span> 를 누르면 오른쪽에서 <b>유형 선택</b> 패널이 밀려 나옵니다.</p>
+
+      <figure>
+        <img src="images/cat-create/10-type-panel.png" alt="유형 선택 패널 — 대학교 / 고등학교 / 중학교 학교급별 목록">
+        <figcaption><b>유형 선택 패널.</b> <b>대학교 · 고등학교 · 중학교</b> 학교급으로 나뉘어 있습니다. 대학 기초학력 진단이라면 고등학교 과정에서 고르는 경우가 많습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:100px">학교급</th><th>선택할 수 있는 과정 (수학 기준)</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>대학교</b></td>
+              <td>선형대수학, 미적분학, 공업수학, 이산수학, 정수론, 기초수학, 일반통계학,<br>
+                  피어슨 현대 대수학/Algebra, 피어슨 선형대수, 피어슨 공학수학, 피어슨 정수론,<br>
+                  피어슨 이산수학, 피어슨 확률의 입문, 피어슨 수리통계학 개론</td>
+            </tr>
+            <tr><td><b>고등학교</b></td><td>수학(상), 수학(하), 수학1, 수학2, 확률과 통계, 미적분, 기하</td></tr>
+            <tr><td><b>중학교</b></td><td>중 1-1 이하 학년·학기별 과정</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        각 과정 왼쪽의 <b>▶</b> 를 누르면 그 안의 <b>세부 단원</b>이 펼쳐집니다.
+        단원 단위로 골라도 되고, 과정 전체를 체크해 한 번에 담아도 됩니다.
+      </p>
+
+      <figure>
+        <img src="images/cat-create/11-type-checked.png" alt="유형 선택 — 수학(상), 수학(하) 체크된 상태">
+        <figcaption><b>고등학교 과정에서 수학(상)·수학(하)를 체크한 모습.</b> 하나라도 고르면 아래 <span class="ui">선택 완료</span> 가 활성화됩니다.</figcaption>
+      </figure>
+
+      <h3>7-4. 선택 결과와 문제 미리 보기</h3>
+      <p>
+        <span class="ui">선택 완료</span> 를 누르면 영역 안에 <b>유형 칩</b>이 줄지어 들어옵니다.
+        칩마다 <code>고등 · 수학(상) 다항식 | 59개 하위 유형</code> 처럼 <b>몇 개의 하위 유형이 포함됐는지</b>가 표시됩니다.
+      </p>
+
+      <figure>
+        <img src="images/cat-create/12-types-preview.png" alt="선택된 유형 칩들과 문제 미리 보기 카드">
+        <figcaption><b>유형 칩과 문제 미리 보기.</b> 칩의 <b>✕</b> 로 개별 유형을 뺄 수 있습니다. 아래에는 실제 출제될 만한 문항이 난이도와 함께 5개 표시됩니다.</figcaption>
+      </figure>
+
+      <p>
+        <b>문제 미리 보기</b>는 그 영역에서 어떤 난이도의 문항이 나올지 감을 잡는 용도입니다.
+        각 카드 아래에 <code>주관식 · 하</code>, <code>객관식 · 중</code>, <code>주관식 · 최상</code> 처럼
+        <b>문항 형태와 난이도</b>가 붙어 있습니다.
+      </p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">기능</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><span class="ui g">🔍 크게 보기</span></td><td>해당 문항을 확대해서 확인</td></tr>
+            <tr><td><span class="ui g">↻ 새로고침</span></td><td>다른 문항 표본으로 바꿔 보기</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">미리 보기 문항이 그대로 나오는 것은 아닙니다</span>
+        <p>
+          화면에도 <b>"실제 출제 문제와 다를 수 있어요."</b> 라고 적혀 있습니다.
+          CAT평가는 학생마다 다른 문항이 나가는 적응형이므로, 미리 보기는 <b>범위와 난이도를 가늠하는 표본</b>일 뿐입니다.
+        </p>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">영역을 나누는 요령</span>
+        <p>
+          위 예시에서는 영역을 이렇게 나눴습니다 — <b>영역1</b>에 수학(상)/(하)의 다항식·방정식과 부등식·도형의 방정식·집합과 명제·함수·순열과 조합,
+          <b>영역2</b>에 수학1/수학2의 지수함수와 로그함수·삼각함수·수열·함수의 극한과 연속·미분·적분.
+        </p>
+        <p>
+          영역을 너무 잘게 쪼개면 영역당 문항이 적어져 성취도가 들쭉날쭉해집니다.
+          <b>학생에게 "이 영역이 약하다"고 말해 줄 만한 크기</b>, 보통 <b>3~6개</b> 정도가 적당합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 8 ══════════ -->
+    <section class="doc" id="s8">
+      <div class="sec-h"><span class="sec-n">8</span><h2>만든 평가 확인하기</h2></div>
+
+      <p>만들기를 마치면 <b>"평가를 만들었어요."</b> 알림이 뜨고, CAT평가 관리 목록에 새 평가가 <span style="color:#ef4444;font-weight:700">NEW</span> 표시와 함께 들어옵니다.</p>
+
+      <figure>
+        <img src="images/cat-create/13-created.png" alt="CAT평가 관리 목록 — 만들어진 평가가 진행 중 상태로 표시된 화면">
+        <figcaption><b>생성 직후의 목록.</b> 왼쪽 위 드롭다운이 <code>2026</code> / <code>2026-2 기초학력 진단평가</code> 로 맞춰져 있어야 이 평가가 보입니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">컬럼</th><th>읽는 법</th></tr></thead>
+          <tbody>
+            <tr><td><b>유형</b></td><td>만들 때 고른 평가 유형. 예) <span class="ui g">성취도평가</span></td></tr>
+            <tr><td><b>과목군</b></td><td>예) 수학</td></tr>
+            <tr><td><b>상태</b></td><td><b>시작 전</b> · <b>진행 중</b> · <b>종료</b> — 기간에 따라 자동으로 바뀝니다</td></tr>
+            <tr><td><b>평가명 / 기간</b></td><td>평가명과 <code>시작일시 - 종료일시</code></td></tr>
+            <tr><td><b>제출 / 응시 / 예정 현황</b></td><td><code>0 / 0 / 7명</code> = <b>제출 완료</b> 0명, <b>응시 중</b> 0명, <b>대상</b> 7명</td></tr>
+            <tr><td><b>제출 · 응시율</b></td><td>대상 대비 비율 막대 두 개</td></tr>
+            <tr><td><span class="ui p">결과 확인</span></td><td>이 평가의 결과 화면으로 이동</td></tr>
+            <tr><td><span class="ui g">⋮</span></td><td>수정 · 삭제 등 추가 메뉴</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">목록에서 평가가 안 보인다면 필터를 확인하세요</span>
+        <p>
+          CAT평가 목록은 <b>연도 + 평가 그룹</b>으로 걸러서 보여 줍니다.
+          방금 만든 평가가 안 보인다면 대개 왼쪽 위 두 드롭다운이 <b>다른 그룹</b>을 가리키고 있는 것입니다.
+        </p>
+      </div>
+
+      <h3>8-1. 학생 화면 미리보기</h3>
+      <p>
+        오른쪽 위 <span class="ui g">▭ 학생 화면 미리보기</span> 를 누르면
+        <b>학생에게 이 평가가 어떻게 보이는지</b>를 그대로 확인할 수 있습니다.
+        학생에게 안내하기 전에 평가명·기간·안내 문구가 의도대로 보이는지 한 번 확인하고 넘어가는 것을 권합니다.
+      </p>
+    </section>
+
+    <!-- ══════════ 9 ══════════ -->
+    <section class="doc" id="s9">
+      <div class="sec-h"><span class="sec-n">9</span><h2>결과 · 데이터 관리하기</h2></div>
+
+      <ol class="steps">
+        <li>
+          <b>응시 현황 지켜보기</b>
+          목록의 <b>제출 / 응시 / 예정 현황</b>과 응시율 막대로 진행 상황을 봅니다.
+          마감이 다가오는데 응시율이 낮으면 <span class="path">메시지</span> 로 안내를 보냅니다.
+        </li>
+        <li>
+          <b>결과 확인</b>
+          <span class="ui p">결과 확인</span> 또는 <span class="ui g">📄 보고서 보기</span> 로
+          학생별 결과와 영역별 성취도를 봅니다.
+        </li>
+        <li>
+          <b>데이터 내려받기</b>
+          <span class="ui g">↓ 응시 데이터</span> 는 응시 기록을,
+          <span class="ui g">↓ 보완학습 데이터</span> 는 응시 후 진행된 보완학습 기록을 파일로 받습니다.
+          <b>사업 성과 보고나 사전·사후 비교 분석에 쓰는 원천 데이터</b>입니다.
+        </li>
+        <li>
+          <b>대상자 추가</b>
+          평가가 시작된 뒤에도 학생을 <b>추가</b>할 수 있습니다.
+          수강 정정 등으로 명단이 늘어나면 여기서 넣습니다.
+        </li>
+        <li>
+          <b>종료 날짜 연장</b>
+          응시율이 낮으면 종료 날짜를 미룰 수 있습니다. 시작 후에도 변경 가능합니다.
+        </li>
+      </ol>
+
+      <div class="note info">
+        <span class="lbl">학생이 실제로 무엇을 하는지 알아 두면 안내가 쉬워집니다</span>
+        <p>
+          학생은 응시 후 <b>보고서 보기 → AI 추천 개념학습 → 개념 카드 학습 → 인증서</b> 순서로 진행합니다.
+          자세한 내용은 <a href="cat-student.html">학생용 응시·보완학습 매뉴얼</a>에서 확인하세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 10 ══════════ -->
+    <section class="doc" id="s10">
+      <div class="sec-h"><span class="sec-n">10</span><h2>자주 겪는 상황</h2></div>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:38%">상황</th><th>조치</th></tr></thead>
+          <tbody>
+            <tr><td>학생이 "시험이 안 보인다"고 함</td><td><b>평가 대상</b>에 그 학생이 들어 있는지 확인. 대부분 대상 지정 누락입니다. 시작 날짜가 아직 안 됐을 수도 있습니다.</td></tr>
+            <tr><td>만든 평가가 목록에 없음</td><td>왼쪽 위 <b>연도 · 평가 그룹</b> 드롭다운이 그 평가의 그룹을 가리키는지 확인</td></tr>
+            <tr><td>영역 구성을 잘못 잡았는데 이미 시작됨</td><td>시작 후에는 <b>영역 변경 불가</b>. 새 평가를 만들어 다시 여는 수밖에 없습니다.</td></tr>
+            <tr><td>과목군이 회색으로 안 눌림</td><td>미계약 과목이거나 담당 과목 미설정. <span class="path">운영 → 교수자 관리</span> 확인 후 교수·학습센터 문의</td></tr>
+            <tr><td>학생이 AI 추천 학습을 못 받음</td><td><b>개념 추천</b> 토글이 꺼져 있는지 확인 (→ <a href="#t-concept">4-4</a>)</td></tr>
+            <tr><td><span class="ui g">↓ 응시 데이터</span> 가 안 눌림</td><td>연도·그룹을 골라 평가를 선택해야 활성화됩니다.</td></tr>
+            <tr><td>응시율이 너무 낮음</td><td>종료 날짜를 연장하고 <span class="path">메시지</span> 로 재안내</td></tr>
+            <tr><td>평가명이 <code>2026-08-24에 만든 CAT평가</code> 로 되어 있음</td><td>기본값을 그대로 둔 것입니다. <b>학생 화면에 그대로 보이므로</b> 목록에서 수정하세요.</td></tr>
+            <tr><td>수업 시간 안에 안 끝남</td><td><b>진단 깊이</b>를 낮추거나 영역 수를 줄여 새로 만드세요. <b>저성취자 조기 종료</b>도 함께 검토.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ══════════ 11 ══════════ -->
+    <section class="doc" id="s11">
+      <div class="sec-h"><span class="sec-n">11</span><h2>체크리스트</h2></div>
+
+      <ul class="check">
+        <li><b>평가 그룹</b>이 이번 학기 것으로 지정됐는가</li>
+        <li><b>평가명</b>을 기본값에서 알아볼 수 있는 이름으로 바꿨는가 <span class="opt">— 학생 화면에 그대로 보입니다</span></li>
+        <li><b>과목군과 평가 과목</b>이 실제 수업 과목과 맞는가</li>
+        <li><b>시작·종료 날짜</b>의 <b>시각</b>까지 확인했는가 <span class="opt">— 00:00 / 23:55</span></li>
+        <li><b>평가 대상</b> 인원수가 실제 명단과 일치하는가</li>
+        <li>보완학습·인증서를 운영한다면 <b>개념 추천</b>이 켜져 있는가</li>
+        <li>직접 구성이라면 <b>영역이 2개 이상</b>이고 각 영역에 <b>유형이 들어 있는가</b></li>
+        <li><b>문제 미리 보기</b>로 난이도가 학생 수준에 맞는지 확인했는가</li>
+        <li><b>진단 깊이</b>가 확보 가능한 응시 시간에 맞는가</li>
+        <li>만든 뒤 <b>학생 화면 미리보기</b>로 실제 노출을 확인했는가</li>
+      </ul>
+
+      <div class="note ok">
+        <span class="lbl">한 줄 요약</span>
+        <p>
+          <b>평가 그룹 → 기본 정보(특히 대상·기간) → 추천 세트 또는 직접 구성 → 만들기.</b>
+          시작 후에는 영역을 못 고치니, 만들기 버튼을 누르기 전에 <b>영역과 대상</b> 두 가지만은 꼭 다시 보세요.
+        </p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  서울여자대학교 교수·학습센터 × 풀리캠퍼스 · 2026학년도 AI 맞춤형 학습 프로그램
+</footer>
+
+<div id="lb"><img src="" alt=""></div>
+
+<script>
+// 아직 없는 스크린샷은 파일명 안내 플레이스홀더로 대체
+(function () {
+  function swap(img) {
+    var d = document.createElement('div');
+    d.className = 'ph';
+    d.innerHTML =
+      '<b>스크린샷 준비 중</b>' +
+      '<code>' + img.getAttribute('src') + '</code>' +
+      '<span>' + (img.alt || '') + '</span>';
+    img.replaceWith(d);
+  }
+  document.querySelectorAll('figure img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', function () { swap(img); });
+  });
+})();
+
+// 목차 스크롤 스파이
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function sync() {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+})();
+
+// 이미지 확대
+(function () {
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('figure img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', function () { lb.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+})();
+</script>
+
+<!--
+────────────────────────────────────────────────────────────
+확인이 필요한 항목 (실제 동작 확인 후 본문 수정 요망)
+────────────────────────────────────────────────────────────
+1. 개념 추천 토글 — 4-4장. 학생용 PDF의 'AI 추천 개념학습 / 인증서'와
+   연결된다고 서술했으나, 토글 옆 ⓘ 툴팁 원문을 확인하지 못함.
+2. 진단 깊이 3단계 — 간단/표준/정밀의 실제 문항 수·소요 시간 미확인.
+   현재는 화면의 설명 문구만 그대로 옮김.
+3. 저성취자 평가 조기 종료 — ⓘ 툴팁 원문 미확인. 동작 서술은 추정.
+4. 평가 대상 [선택] 모달 — 스크린샷 없음. 학생 검색/체크 방식 미확인.
+   4-1 표에서 "선택으로 학생을 지정"까지만 서술.
+5. 평가 유형 8종 — 각 유형이 기능상 무엇이 달라지는지 미확인.
+   현재는 분류 라벨로만 서술.
+6. 추천 세트 전체 목록 — 수학 과목군 기준 5종만 확인.
+   과학·한국어 등 다른 과목군의 세트 목록 미확인.
+7. 만들기 최종 버튼 — 화면 하단 버튼 라벨(만들기/생성하기 등) 미확인.
+8. ⋮ 메뉴 항목 — 수정·삭제 등으로 서술했으나 실제 항목 미확인.
+9. 교수자 초기 비밀번호 — 「교번」으로 안내받았으나 계정 등록 방식에 따라
+   다를 수 있어 초기화 안내를 함께 넣음. pulley1234 는 교수자관리 매뉴얼 기준값.
+────────────────────────────────────────────────────────────
+-->
+
+</body>
+</html>

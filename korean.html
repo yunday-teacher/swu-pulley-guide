@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국어 사용법 — 서울여자대학교 × 풀리캠퍼스</title>
+<meta name="description" content="풀리캠퍼스 한국어 콘텐츠로 학습지를 만들고, 강의를 개설해 학생에게 과제로 내는 방법.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=3">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">서</span>
+      서울여자대학교
+      <span class="brand-sub">× 풀리캠퍼스 매뉴얼</span>
+    </a>
+    <nav class="topnav">
+      <a href="index.html">전체</a>
+      <a href="cat-create.html">CAT평가 만들기</a>
+      <a href="korean.html" class="on">한국어 사용법</a>
+      <a href="cat-student.html">학생 CAT평가 방법</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="images/hero/korean.png" alt="서울여자대학교 × 풀리캠퍼스 — AI 맞춤형 학습 프로그램 한국어 사용법">
+</div>
+
+<div class="layout has-hero">
+
+  <aside class="toc">
+    <div class="toc-h">목차</div>
+    <a href="#s1">1. 한국어 메뉴 열기</a>
+    <a href="#s2">2. 내 학습지 열기</a>
+    <a href="#s3">3. 과목 · 단원 고르기</a>
+    <a href="#s4">4. 학습지 설정하기</a>
+    <a href="#s5">5. 문제 손보기</a>
+    <a href="#s6">6. 학습지 완성하기</a>
+    <a href="#s7">7. 강의 만들기</a>
+    <a href="#s8">8. 학습 현황 보기</a>
+    <a href="#s9">9. 학습지 내주기</a>
+    <a href="#s10">10. 학생 화면 확인하기</a>
+    <a href="#s11">11. 자주 겪는 상황</a>
+    <a href="#s12">12. 체크리스트</a>
+  </aside>
+
+  <main>
+
+    <div class="page-head">
+      <span class="eyebrow">교수자용</span>
+      <h1>한국어 사용법</h1>
+      <p class="lede">
+        풀리캠퍼스가 제공하는 <b>한국어 콘텐츠</b>(기초 한국어 · TOPIK I·II · 해설영상)로
+        <b>학습지를 만들고</b>, 내가 가르치는 학생을 묶어 <b>강의를 개설</b>한 뒤,
+        만든 학습지를 <b>날짜별 과제로 내주는</b> 방법입니다.
+        학생은 자기 화면 일정에서 그 과제를 바로 풀고, 결과는 교수자 대시보드에 쌓입니다.
+      </p>
+      <div class="pagemeta">
+        <span><b>접속</b> <code>admin.pulleycampus.com/login/swu</code></span>
+        <span><b>필요 권한</b> 담당 과목에 <b>한국어</b> 포함</span>
+        <span><b>작성 기준</b> 2026-08-25</span>
+      </div>
+    </div>
+
+    <section class="flow">
+      <div class="flow-h">전체 흐름</div>
+      <div class="flow-row">
+        <div class="flow-step"><span class="n">1</span><div class="t">학습지 만들기</div><div class="d">단원 선택 → 출제</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">2</span><div class="t">강의 만들기</div><div class="d">학생 묶기</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">3</span><div class="t">일정에 배포</div><div class="d">날짜 + 학습지</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">4</span><div class="t">학생 응시</div><div class="d">일정 → 문제 풀기</div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="n">5</span><div class="t">학습 분석</div><div class="d">대시보드 확인</div></div>
+      </div>
+    </section>
+
+    <!-- ══════════ 1 ══════════ -->
+    <section class="doc" id="s1">
+      <div class="sec-h"><span class="sec-n">1</span><h2>한국어 메뉴 열기</h2></div>
+
+      <h3>1-1. 로그인</h3>
+
+      <div class="note info">
+        <span class="lbl">교수자 계정</span>
+        <div class="tw" style="margin:10px 0 0">
+          <table>
+            <tbody>
+              <tr><td style="width:120px"><b>접속 주소</b></td><td><a href="https://admin.pulleycampus.com/login/swu"><code>https://admin.pulleycampus.com/login/swu</code></a></td></tr>
+              <tr><td><b>아이디</b></td><td><b>교번</b><code>@swu.ac.kr</code></td></tr>
+              <tr><td><b>비밀번호</b></td><td><b>교번</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:10px">
+          학생이 쓰는 <code><b>app</b>.pulleycampus.com</code> 과 <b>앞 한 단어가 다릅니다.</b>
+          교수자는 <code><b>admin</b></code> 입니다.
+        </p>
+      </div>
+
+      <div class="note todo">
+        <span class="lbl">비밀번호가 안 맞으면 관리자에게 초기화를 요청하세요</span>
+        <p>
+          계정 등록 방식에 따라 초기 비밀번호가 다를 수 있습니다.
+          교수·학습센터에 문의하면 <span class="path">운영 → 교수자 관리</span> 에서 초기화해 줍니다.
+          초기화 후에는 <code>pulley1234</code> 로 로그인한 뒤 바로 바꾸세요.
+        </p>
+      </div>
+
+      <h3>1-2. 한국어 메뉴</h3>
+
+      <p>
+        로그인하면 왼쪽 검은 사이드바에 과목이 나열됩니다. 그중 <span class="ui g">KO 한국어</span> 를 누르면
+        하위 메뉴 <b>4개</b>가 펼쳐집니다. 이 매뉴얼에서 쓰는 곳은 <b>내 학습지</b>와 <b>강의 관리</b> 둘입니다.
+      </p>
+
+      <figure>
+        <img src="images/korean/00-sidebar.png" alt="사이드바 한국어 하위 메뉴 — 강의 관리, 내 학습자료실, 내 학습지, 내 문제 폴더">
+        <figcaption><b><span class="path">한국어</span> 하위 메뉴.</b> 과목마다 같은 구조로 4개가 붙어 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">메뉴</th><th>하는 일</th></tr></thead>
+          <tbody>
+            <tr><td><b>강의 관리</b> <span class="req">★</span></td><td>내가 가르치는 학생을 묶어 <b>강의</b>를 만들고, 과제를 내고, 학습 현황을 봅니다</td></tr>
+            <tr><td><b>내 학습자료실</b></td><td>한국어 개념·자료를 둘러봅니다</td></tr>
+            <tr><td><b>내 학습지</b> <span class="req">★</span></td><td>학습지를 <b>만들고</b> 보관합니다</td></tr>
+            <tr><td><b>내 문제 폴더</b></td><td>직접 넣어 둔 문제를 모아 둡니다. 학습지 출제 시 여기서도 뽑을 수 있습니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">사이드바에 한국어가 안 보인다면</span>
+        <p>
+          학교가 계약한 과목만 사이드바에 나타납니다. 또 <span class="path">운영 → 교수자 관리</span> 의
+          내 <b>담당 과목</b>에 <code>한국어</code>가 들어 있어야 합니다. 안 보이면 교수·학습센터에 문의하세요.
+        </p>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">순서가 중요합니다</span>
+        <p>
+          <b>학습지를 먼저 만들고</b>, 그다음 <b>강의를 만들고</b>, 마지막에 <b>강의 일정에 학습지를 붙입니다.</b>
+          강의부터 만들어도 되지만, 일정에 붙일 학습지가 없으면 마지막 단계에서 다시 학습지를 만들러 돌아와야 합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 2 ══════════ -->
+    <section class="doc" id="s2">
+      <div class="sec-h"><span class="sec-n">2</span><h2>내 학습지 열기</h2></div>
+
+      <p><span class="path">한국어 → 내 학습지</span> 를 누르면 지금까지 만든 학습지가 모여 있습니다.</p>
+
+      <figure>
+        <img src="images/korean/01-worksheet-list.png" alt="내 학습지 목록 — 유형, 학습지명, 문제 수, 생성일, 출제자">
+        <figcaption><b>내 학습지 목록.</b> 오른쪽 위 <span class="ui">+ 학습지 만들기</span> 로 새로 만듭니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">컬럼 · 버튼</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>유형</b></td><td>만들 때 지정한 분류. <span class="ui g">과제</span> <span class="ui g">강의</span> <span class="ui g">TEST</span> 또는 직접 입력한 값</td></tr>
+            <tr><td><b>학습지명</b></td><td>이름. <b>⇅</b> 로 정렬</td></tr>
+            <tr><td><b>문제 수</b> · <b>생성일</b> · <b>출제자</b></td><td>기본 정보. 생성일도 정렬됩니다</td></tr>
+            <tr><td><span class="ui p">↓ 워드 다운로드</span></td><td>학습지를 <b>워드 파일</b>로 받습니다. 인쇄해서 종이로 나눠 줄 때 씁니다</td></tr>
+            <tr><td><span class="ui g">학습지 상세</span></td><td>담긴 문제를 확인합니다</td></tr>
+            <tr><td><span class="ui g">⋮</span></td><td>수정·삭제 등 추가 메뉴</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">온라인 과제와 종이 시험지, 둘 다 됩니다</span>
+        <p>
+          같은 학습지를 <b>강의 일정에 붙이면 온라인 과제</b>가 되고,
+          <span class="ui p">↓ 워드 다운로드</span> 로 받으면 <b>종이 시험지</b>가 됩니다.
+          수업 중 쪽지시험은 워드로, 예습·복습 과제는 일정으로 내면 편합니다.
+        </p>
+      </div>
+
+      <p>오른쪽 위 <span class="ui">+ 학습지 만들기</span> 를 누르면 <b>4단계</b> 창이 열립니다.</p>
+
+      <div class="flow" style="margin-top:20px">
+        <div class="flow-h">학습지 만들기 4단계</div>
+        <div class="flow-row">
+          <div class="flow-step"><span class="n">1</span><div class="t">과목·단원 선택</div><div class="d">무엇을 낼지</div></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><span class="n">2</span><div class="t">학습지 설정</div><div class="d">몇 개·어느 난이도</div></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><span class="n">3</span><div class="t">문제 교체·추가</div><div class="d">뽑힌 문제 손보기</div></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step"><span class="n">4</span><div class="t">학습지 정보</div><div class="d">이름 짓고 만들기</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ 3 ══════════ -->
+    <section class="doc" id="s3">
+      <div class="sec-h"><span class="sec-n">3</span><h2>Step 1 — 과목 · 단원 고르기</h2></div>
+
+      <p>처음에는 양쪽 모두 비어 있습니다. <b>왼쪽부터</b> 채워 나가면 오른쪽이 열립니다.</p>
+
+      <figure>
+        <img src="images/korean/02-create-empty.png" alt="학습지 만들기 — Step 1과 Step 2가 모두 비어 있는 초기 화면">
+        <figcaption><b>처음 연 화면.</b> 왼쪽 <b>"상단에서 과목을 선택해 주세요."</b>, 오른쪽 <b>"Step 1의 단원과 유형을 선택해 주세요."</b></figcaption>
+      </figure>
+
+      <h3>3-1. 과목 고르기</h3>
+      <p><b>대학과목</b> 탭 아래 칩을 눌러 고릅니다. 한국어는 세 가지가 있고, <b>여러 개를 함께</b> 고를 수 있습니다.</p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:170px">과목</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>기초 한국어</b></td><td>Part 1 · 2 · 3 으로 구성된 입문 과정</td></tr>
+            <tr><td><b>한국어</b></td><td><b>TOPIK</b> 체계. 급수 → 영역(듣기·읽기) → 유형으로 내려갑니다</td></tr>
+            <tr><td><b>한국어(해설영상)</b></td><td>해설영상이 붙어 있는 문제</td></tr>
+            <tr><td><b>내 문제 폴더</b> <span class="opt">별도</span></td><td>내가 따로 모아 둔 문제. 구분선 왼쪽에 따로 있습니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure>
+        <img src="images/korean/03-subject-picked.png" alt="Step 1에서 기초 한국어·한국어·한국어(해설영상) 세 과목을 모두 선택한 상태">
+        <figcaption><b>과목을 고른 모습.</b> 칩에 <b>✓</b> 가 붙고 아래에 <b>단원 트리</b>가 나타납니다.</figcaption>
+      </figure>
+
+      <h3>3-2. 단원 · 유형 체크</h3>
+      <p>
+        트리의 <b>▶</b> 를 눌러 펼치고, 출제할 범위에 체크합니다.
+        <b>위 단계를 체크하면 그 아래가 전부</b> 선택되고, 필요하면 세부 유형만 골라도 됩니다.
+      </p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:110px">단계</th><th>예시</th></tr></thead>
+          <tbody>
+            <tr><td>과목</td><td>한국어</td></tr>
+            <tr><td>급수</td><td>TOPIK I</td></tr>
+            <tr><td>영역</td><td>듣기</td></tr>
+            <tr><td>대분류</td><td>짧은 대화</td></tr>
+            <tr><td>유형</td><td>맞는 대답 고르기 · 이어지는 말 고르기 · 담화 장소 고르기 · 화제 고르기</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">수준별로 나누고 싶다면 여기서 갈라집니다</span>
+        <p>
+          같은 반이라도 TOPIK 수준이 다르면 <b>TOPIK I 만 담은 학습지</b>와 <b>TOPIK II 만 담은 학습지</b>를 각각 만들어
+          학생에 따라 다른 과제를 내줄 수 있습니다. 한국어 능력차가 큰 외국인학생 수업에서 특히 유용합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 4 ══════════ -->
+    <section class="doc" id="s4">
+      <div class="sec-h"><span class="sec-n">4</span><h2>Step 2 — 학습지 설정하기</h2></div>
+
+      <p>단원을 체크하면 오른쪽 <b>Step 2</b> 가 열립니다. <b>몇 문제를, 어떤 형식으로, 어느 난이도로</b> 뽑을지 정합니다.</p>
+
+      <figure>
+        <img src="images/korean/04-unit-settings.png" alt="Step 1 단원 트리 체크와 Step 2 학습지 설정 화면">
+        <figcaption><b>단원 체크 + 설정.</b> 아래쪽에 <b>학습지 문제 수 20개 | 유형 수 79개</b> 처럼 실시간으로 집계됩니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">항목</th><th>선택지</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>문제 수</b></td>
+              <td>10 · 20 · 30 · 50 · 직접설정</td>
+              <td><b>직접설정</b>을 고르면 숫자 칸이 열려 원하는 개수를 넣습니다</td>
+            </tr>
+            <tr>
+              <td><b>문제 형식</b></td>
+              <td>전체 · 객관식 · 주관식</td>
+              <td>한국어 TOPIK 문항은 대부분 객관식입니다</td>
+            </tr>
+            <tr>
+              <td><b>난이도 비율</b></td>
+              <td>하 · 중하 · 중 · 상 · 최상<br>직접설정 · <span class="ui g">난이도 설정</span></td>
+              <td>고른 난이도를 중심으로 뽑습니다. <b>직접설정</b>으로 비율을 직접 배분할 수도 있습니다</td>
+            </tr>
+            <tr>
+              <td><b>기존 출제 문제 제외</b></td>
+              <td>체크박스</td>
+              <td>켜면 <b>전에 낸 적 있는 문제를 빼고</b> 뽑습니다</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">사전·사후 평가를 만든다면 «기존 출제 문제 제외»를 켜세요</span>
+        <p>
+          같은 범위로 학습지를 두 번 내면 <b>같은 문제가 다시 나올 수 있습니다.</b>
+          사전과 사후를 비교하려는 경우 학생이 이미 본 문제가 섞이면 점수가 부풀려집니다.
+          두 번째 학습지를 만들 때 이 체크박스를 켜 두세요.
+        </p>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">«유형 수»와 «문제 수»는 다릅니다</span>
+        <p>
+          하단의 <b>유형 수 79개</b>는 내가 체크한 <b>출제 범위의 크기</b>이고,
+          <b>학습지 문제 수 20개</b>는 그중에서 <b>실제로 뽑을 개수</b>입니다.
+          범위를 넓게 잡고 문제 수를 적게 두면 매번 다른 문제가 나옵니다.
+        </p>
+      </div>
+
+      <p>다 정했으면 오른쪽 아래 <span class="ui">다음 단계</span> 를 누릅니다.</p>
+    </section>
+
+    <!-- ══════════ 5 ══════════ -->
+    <section class="doc" id="s5">
+      <div class="sec-h"><span class="sec-n">5</span><h2>Step 3 — 문제 손보기</h2></div>
+
+      <p>
+        설정대로 <b>문제가 자동으로 뽑혀 나옵니다.</b> 이 단계에서 실제 문제를 훑어보고,
+        마음에 안 드는 문제를 <b>바꾸거나 빼거나 더할</b> 수 있습니다.
+      </p>
+
+      <figure>
+        <img src="images/korean/05-step3-summary.png" alt="Step 3 - 학습지 요약과 선택한 문제 목록">
+        <figcaption><b>Step 3 화면.</b> 왼쪽 <b>3-1 문제 교체 및 추가</b>, 오른쪽 <b>3-2 선택한 문제 목록</b>입니다.</figcaption>
+      </figure>
+
+      <h3>5-1. 학습지 요약 (왼쪽 첫 번째 탭)</h3>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">영역</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>문제 통계</b></td><td>총 문제 수, <b>객관식/주관식</b> 내역, <b>난이도별 막대</b>(하·중하·중·상·최상)</td></tr>
+            <tr><td><b>문제 순서</b></td><td>번호 · 유형명 · 난이도 · 문제 유형 표. 왼쪽 <b>⣿</b> 손잡이를 끌어 <b>순서를 바꿉니다</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">난이도 막대를 꼭 보세요</span>
+        <p>
+          예시에서는 <b>하 1 · 중하 6 · 중 10 · 상 3 · 최상 0</b> 으로 뽑혔습니다.
+          내 학생 수준보다 치우쳐 있으면 <b>이전 단계</b>로 돌아가 난이도 비율을 조정하는 편이 빠릅니다.
+        </p>
+      </div>
+
+      <h3>5-2. 선택한 문제 목록 (오른쪽)</h3>
+      <p>뽑힌 문제가 실제 모습 그대로 나열됩니다. 문항마다 <b>유형명 · 난이도 · 문제 형식</b>이 붙어 있습니다.</p>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:170px">기능</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><b>문제 난이도 오름차순</b></td><td>정렬 기준을 바꿉니다</td></tr>
+            <tr><td><b>문제만 보기</b></td><td>정답·해설을 감추고 문제만 봅니다</td></tr>
+            <tr><td><span class="ui p">유사 문제</span></td><td>그 문항과 <b>비슷한 문제</b>를 왼쪽에 띄웁니다</td></tr>
+            <tr><td><span style="color:var(--red);font-weight:600">삭제</span></td><td>그 문항을 학습지에서 뺍니다</td></tr>
+            <tr><td><b>⣿</b> 손잡이</td><td>끌어서 순서 변경</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>5-3. 유사 문제로 바꾸기</h3>
+      <p>
+        바꾸고 싶은 문항의 <span class="ui p">유사 문제</span> 를 누르면 왼쪽 탭이 <b>유사 문제</b>로 바뀌고
+        비슷한 문항들이 나옵니다.
+      </p>
+
+      <figure>
+        <img src="images/korean/06-step3-similar.png" alt="유사 문제 탭 — 문제 교체와 문제 추가 버튼">
+        <figcaption><b>유사 문제.</b> 위쪽 난이도 필터(전체·하·중하·중·상·최상)로 원하는 수준만 볼 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="opts">
+        <div class="opt-card">
+          <div class="k">바꾸기</div>
+          <h4>문제 교체</h4>
+          <p>오른쪽에서 <b>선택된 문항을 이 문제로 갈아 끼웁니다.</b> 총 문제 수는 그대로입니다.</p>
+        </div>
+        <div class="opt-card">
+          <div class="k">늘리기</div>
+          <h4>문제 추가</h4>
+          <p>학습지에 <b>한 문항을 더합니다.</b> 총 문제 수가 1 늘어납니다.</p>
+        </div>
+      </div>
+
+      <p>
+        왼쪽 <b>새 문제 추가</b> 탭에서는 유사 문제와 무관하게 <b>범위 안의 다른 문제</b>를 찾아 넣을 수 있습니다.
+        다 손봤으면 <span class="ui">다음 단계</span> 를 누릅니다.
+      </p>
+    </section>
+
+    <!-- ══════════ 6 ══════════ -->
+    <section class="doc" id="s6">
+      <div class="sec-h"><span class="sec-n">6</span><h2>Step 4 — 학습지 완성하기</h2></div>
+
+      <figure>
+        <img src="images/korean/07-step4-info.png" alt="Step 4 학습지 정보 — 학습지명, 출제자, 유형">
+        <figcaption><b>마지막 단계.</b> 이름을 짓고 <span class="ui">만들기</span> 를 누르면 끝입니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:110px">항목</th><th class="c" style="width:56px">필수</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>학습지명</b></td><td class="c"><span class="req">●</span></td>
+              <td><b>학생 화면에 그대로 보이는 이름</b>입니다. 예) <code>1주차 토픽1,2</code></td>
+            </tr>
+            <tr>
+              <td><b>출제자</b></td><td class="c"><span class="opt">—</span></td>
+              <td>비워 두면 <b>내 이름</b>이 들어갑니다</td>
+            </tr>
+            <tr>
+              <td><b>유형</b></td><td class="c"><span class="req">●</span></td>
+              <td><span class="ui g">과제</span> <span class="ui g">강의</span> <span class="ui g">TEST</span> <span class="ui g">직접입력</span> 중 선택. 목록에서 분류 뱃지로 표시됩니다</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note warn">
+        <span class="lbl">학습지명은 «몇 주차 · 무슨 범위»가 보이게</span>
+        <p>
+          기본값을 그대로 두면 <code>2026-08-25에 만든 학습지</code> 처럼 날짜만 남습니다.
+          학기가 지나면 무엇을 낸 학습지인지 구분이 안 되고, <b>학생도 무슨 과제인지 모릅니다.</b>
+          <code>1주차 토픽1,2</code> 처럼 <b>주차 + 범위</b>로 지으세요.
+        </p>
+      </div>
+
+      <p><span class="ui">만들기</span> 를 누르면 <b>내 학습지</b> 목록 맨 위에 <span style="color:#ef4444;font-weight:700">NEW</span> 표시와 함께 들어옵니다.</p>
+    </section>
+
+    <!-- ══════════ 7 ══════════ -->
+    <section class="doc" id="s7">
+      <div class="sec-h"><span class="sec-n">7</span><h2>강의 만들기</h2></div>
+
+      <p>
+        <b>강의</b>는 학생을 묶는 단위입니다. 과제를 내고 학습 현황을 보려면 먼저 강의가 있어야 합니다.
+        <span class="path">한국어 → 강의 관리</span> 로 들어갑니다.
+      </p>
+
+      <figure>
+        <img src="images/korean/08-course-empty.png" alt="한국어 강의 관리 — 강의가 없어요 빈 화면">
+        <figcaption><b>강의 관리 화면.</b> <b>담당 강의</b>(내가 만든 것)와 <b>참여 강의</b>(다른 교수님이 나를 넣은 것) 탭이 있습니다.</figcaption>
+      </figure>
+
+      <p>오른쪽 위 <span class="ui">+ 강의 만들기</span> 를 누릅니다.</p>
+
+      <figure>
+        <img src="images/korean/09-course-create.png" alt="강의 만들기 창 — 강의명, 담당교수, 참여교수 선택, 학생 선택">
+        <figcaption><b>강의 만들기 창.</b> <b>강의명</b>과 <b>학생 선택</b>만 필수이고 나머지는 비워도 됩니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:130px">항목</th><th class="c" style="width:56px">필수</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td><b>강의명</b></td><td class="c"><span class="req">●</span></td><td>예) <code>토픽 1,2(TEST)</code>, <code>2026-2 유학생 한국어</code></td></tr>
+            <tr><td><b>담당교수</b></td><td class="c"><span class="opt">—</span></td><td>기본값은 나. 드롭다운으로 바꿀 수 있습니다</td></tr>
+            <tr><td><b>상세 정보</b></td><td class="c"><span class="opt">—</span></td><td>학기·요일·시간 메모. 예) <code>2025-1 / 월 11-13</code></td></tr>
+            <tr><td><b>강의실</b></td><td class="c"><span class="opt">—</span></td><td>예) <code>A동 201호</code></td></tr>
+            <tr><td><b>참여교수 선택</b></td><td class="c"><span class="opt">—</span></td><td>이름으로 검색해 <span class="ui g">선택</span>. <b>여러 교수님이 함께 보는 강의</b>에 씁니다</td></tr>
+            <tr><td><b>학생 선택</b></td><td class="c"><span class="req">●</span></td><td>아래 5-1 참고</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>7-1. 학생 넣는 두 가지 방법</h3>
+
+      <div class="opts">
+        <div class="opt-card hl">
+          <div class="k">소수일 때</div>
+          <h4>목록에서 선택</h4>
+          <p><b>이름 · 학번 · 학과</b>로 검색해 한 명씩 <span class="ui g">선택</span>. 고른 학생은 오른쪽 <b>선택된 학생</b>에 쌓입니다.</p>
+        </div>
+        <div class="opt-card">
+          <div class="k">다수일 때</div>
+          <h4>이메일로 일괄 선택</h4>
+          <p>이메일 목록을 <b>한 번에 붙여 넣어</b> 등록합니다. 명단이 엑셀에 있으면 이쪽이 훨씬 빠릅니다.</p>
+        </div>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">강의를 어떻게 나눌지</span>
+        <p>
+          정해진 규칙은 없습니다. 목적에 맞게 묶으세요.
+        </p>
+        <ul>
+          <li><b>분반별</b> — 실제 수업 분반 그대로 (예: 교양한국어 1분반)</li>
+          <li><b>목표별</b> — TOPIK 대비반, 초급반·중급반처럼 수준별로</li>
+          <li><b>전체 묶음</b> — <b>외국인학생을 한 강의에 모두</b> 넣어 한꺼번에 관리</li>
+        </ul>
+        <p>
+          한 학생이 <b>여러 강의에 동시에</b> 들어가도 됩니다.
+          분반 강의로 수업 과제를 내면서, 별도의 TOPIK 대비 강의로 추가 과제를 낼 수 있습니다.
+        </p>
+      </div>
+
+      <p><span class="ui">만들기</span> 를 누르면 목록에 강의 카드가 생깁니다.</p>
+
+      <figure>
+        <img src="images/korean/10-course-card.png" alt="만들어진 강의 카드 — 담당교수, 학생수, 강의실, 상세정보, 참여교수">
+        <figcaption><b>강의 카드.</b> <b>학생수</b>가 실제 명단과 맞는지 여기서 바로 확인하세요. 오른쪽 <span class="ui g">⋮</span> 로 수정·삭제합니다.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ══════════ 8 ══════════ -->
+    <section class="doc" id="s8">
+      <div class="sec-h"><span class="sec-n">8</span><h2>학습 현황 보기</h2></div>
+
+      <p>강의 카드를 누르면 그 강의의 <b>대시보드</b>가 열립니다. 탭이 두 개입니다.</p>
+
+      <figure>
+        <img src="images/korean/12-tabs.png" alt="학습 분석 / 일정 관리 탭">
+        <figcaption><b>학습 분석</b>은 결과를 보는 곳, <b>일정 관리</b>는 과제를 내는 곳입니다.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/korean/11-course-dash.png" alt="강의 상세 학습 분석 — 학생별 학습량, 학생 랭킹">
+        <figcaption><b>학습 분석 탭.</b> 왼쪽에 학생 목록이 있어 <b>전체</b> 또는 <b>학생 한 명</b>만 골라 볼 수 있습니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:160px">영역</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>기간 필터</b></td><td>오늘 · 1주일 · 1개월 · 3개월, 또는 날짜를 직접 지정</td></tr>
+            <tr><td><b>조회 과목 설정</b></td><td>여러 과목을 가르치면 볼 과목을 고릅니다</td></tr>
+            <tr><td><b>평가 포함</b> 토글</td><td>켜면 <b>평가에서 푼 문제까지</b> 집계에 넣습니다</td></tr>
+            <tr><td><b>학생별 학습량</b></td><td><b>푼 문제 수</b>와 <b>학습 시간</b>을 <b>평균과 나란히</b> 보여 줍니다</td></tr>
+            <tr><td><span class="ui p">↓ 데이터 다운로드</span></td><td>학습량 데이터를 파일로 받습니다. <b>사업 성과 보고용 원천 데이터</b></td></tr>
+            <tr><td><b>학생 랭킹</b></td><td><b>푼 문제 수</b> / <b>정답률</b> 기준. <b>BEST 3</b>(열심히 학습해요) · <b>WORST 3</b>(학습이 부족해요)</td></tr>
+            <tr><td><b>하단 표</b></td><td>이름 · 푼 문제 수 · 맞은 문제 수 · 정답률 · 학습 시간 · 최근 학습일. 각 컬럼 정렬 가능</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note ok">
+        <span class="lbl">«WORST 3»를 중도 이탈 신호로 쓰세요</span>
+        <p>
+          학습이 부족한 학생 3명이 자동으로 뜹니다. 과제 마감 전에 이 명단을 확인해
+          <span class="path">메시지</span> 로 개별 안내를 보내면 미제출을 크게 줄일 수 있습니다.
+          <b>최근 학습일</b>이 며칠째 비어 있는 학생도 같은 신호입니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 9 ══════════ -->
+    <section class="doc" id="s9">
+      <div class="sec-h"><span class="sec-n">9</span><h2>학습지 내주기</h2></div>
+
+      <p>만든 학습지를 <b>날짜에 붙이면</b> 학생 화면에 과제로 나타납니다. <b>일정 관리</b> 탭으로 갑니다.</p>
+
+      <figure>
+        <img src="images/korean/13-schedule-empty.png" alt="일정 관리 탭 — 날짜별로 일정이 없어요">
+        <figcaption><b>일정 관리 탭.</b> 주 단위로 날짜가 나열됩니다. 아직 아무것도 없으면 <b>"일정이 없어요."</b></figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/korean/14-schedule-btn.png" alt="일정 추가·수정 버튼">
+        <figcaption>오른쪽 위 <span class="ui">✎ 일정 추가 · 수정</span> 을 누릅니다.</figcaption>
+      </figure>
+
+      <h3>9-1. 날짜와 학습지 고르기</h3>
+
+      <figure>
+        <img src="images/korean/15-schedule-add.png" alt="일정 추가 — Step 1 날짜 선택과 Step 2 학습지 추가">
+        <figcaption><b>왼쪽에서 날짜를 고르고, 오른쪽에서 학습지를 고릅니다.</b> 순서가 중요합니다.</figcaption>
+      </figure>
+
+      <ol class="steps">
+        <li>
+          <b>왼쪽 Step 1에서 날짜를 체크합니다</b>
+          체크 전에는 각 날짜에 <b>"날짜를 선택해 주세요."</b> 라고만 나옵니다.
+          <b>전체 선택</b>으로 그 주를 한 번에 고를 수도 있습니다. 위쪽 날짜 범위로 다른 주간으로 이동합니다.
+        </li>
+        <li>
+          <b>오른쪽 Step 2에서 학습지를 찾습니다</b>
+          <b>내 학습지</b> 탭에는 내가 만든 학습지가, <b>개념자료실</b> 탭에는 풀리캠퍼스 기본 콘텐츠가 있습니다.
+          학습지명으로 검색할 수 있습니다.
+        </li>
+        <li>
+          <b>해당 행의 <span class="ui g">추가</span> 를 누릅니다</b>
+          체크해 둔 <b>모든 날짜에 한꺼번에</b> 들어갑니다.
+        </li>
+        <li>
+          <b>확인하고 <span class="ui">저장</span></b>
+          날짜마다 붙은 학습지가 보이고, 잘못 붙었으면 <span style="color:var(--red);font-weight:600">삭제</span> 로 뺍니다.
+        </li>
+      </ol>
+
+      <figure>
+        <img src="images/korean/16-schedule-picked.png" alt="날짜 25·26·27일에 학습지가 추가된 상태">
+        <figcaption><b>추가된 모습.</b> 체크한 25 · 26 · 27일 모두에 <span class="ui g">과제</span> <code>1주차 토픽1,2</code> 가 붙었습니다.</figcaption>
+      </figure>
+
+      <div class="note warn">
+        <span class="lbl">날짜를 먼저 체크하지 않으면 추가되지 않습니다</span>
+        <p>
+          <span class="ui g">추가</span> 는 <b>체크된 날짜에만</b> 붙습니다. 날짜를 하나도 고르지 않고 누르면 아무 일도 일어나지 않습니다.
+          반대로 여러 날짜를 체크한 상태에서 누르면 <b>그 날짜 전부에</b> 같은 학습지가 붙으니,
+          하루만 낼 생각이었다면 체크를 다시 확인하세요.
+        </p>
+      </div>
+
+      <h3>9-2. 등록 결과</h3>
+
+      <figure>
+        <img src="images/korean/17-schedule-done.png" alt="일정 관리 — 날짜별로 과제와 학습한 학생 수가 표시된 화면">
+        <figcaption><b>저장 후.</b> 날짜마다 과제와 <b>학습한 학생 수 0/2명</b> 이 표시됩니다.</figcaption>
+      </figure>
+
+      <p>
+        <b>학습한 학생 수</b>가 곧 제출 현황입니다. <code>0/2명</code> 은 대상 2명 중 0명이 했다는 뜻입니다.
+        마감이 다가오는데 숫자가 안 오르면 <a href="#s8">학습 분석</a> 에서 누가 안 했는지 확인하세요.
+      </p>
+    </section>
+
+    <!-- ══════════ 10 ══════════ -->
+    <section class="doc" id="s10">
+      <div class="sec-h"><span class="sec-n">10</span><h2>학생 화면 확인하기</h2></div>
+
+      <p>
+        학생은 <code>app.pulleycampus.com/login/swu</code> 로 들어갑니다. 교수자 화면과 주소가 다릅니다.
+        내가 낸 과제가 학생에게 어떻게 보이는지 알아 두면 안내하기 쉽습니다.
+      </p>
+
+      <h3>10-1. 홈 → 일정 → 문제 풀기</h3>
+
+      <figure>
+        <img src="images/korean/18-student-home.png" alt="학생 화면 학습현황과 일정 — 과제와 문제 풀기 버튼">
+        <figcaption><b>학생 홈.</b> 오른쪽 아래 <b>일정</b> 탭에 내가 낸 과제가 뜨고, <span class="ui p">문제 풀기</span> 로 바로 풉니다.</figcaption>
+      </figure>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:150px">학생이 보는 것</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td><b>학습현황</b></td><td>과목별 <b>푼 문제 수</b>·<b>학습 시간</b>을 평균과 비교. <b>강점 영역</b>·<b>취약 영역</b>도 함께</td></tr>
+            <tr><td><b>최근 학습지 / 일정</b></td><td><b>일정</b> 탭에 날짜별 과제 목록</td></tr>
+            <tr><td><b>과제 행</b></td><td>완료 표시 · 과목 뱃지 · 과제명 · <b>푼 문제/전체</b> · <b>정답률</b></td></tr>
+            <tr><td><span class="ui p">문제 풀기</span></td><td>내가 만든 학습지를 바로 풉니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note info">
+        <span class="lbl">학생에게 이렇게 안내하세요</span>
+        <p>
+          <b>"로그인 → 홈 → 오른쪽 아래 «일정» 탭 → 오늘 날짜의 과제 → «문제 풀기»"</b><br>
+          첫 안내 때 이 한 줄만 정확히 전달하면 대부분 찾아갑니다.
+        </p>
+      </div>
+
+      <h3>10-2. 학습자료실 — 스스로 공부하기</h3>
+      <p>
+        과제와 별개로, 학생은 <b>풀리캠퍼스 안의 모든 한국어 콘텐츠</b>를 스스로 찾아 공부할 수 있습니다.
+        상단 <span class="ui p">학습자료실</span> → <b>기본 개념</b> 입니다.
+      </p>
+
+      <figure>
+        <img src="images/korean/19-student-nav.png" alt="학생 화면 학습자료실 메뉴 — 기본 개념과 내 강의">
+        <figcaption><b>학습자료실</b> 아래에 <b>기본 개념</b>(전체 콘텐츠)과 <b>내 강의</b>(내가 속한 강의)가 있습니다.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/korean/20-student-concept.png" alt="학생 화면 기본 개념 — KOREAN 과목의 TOPIK1 문법 개념카드">
+        <figcaption><b>기본 개념 — KOREAN.</b> <b>TOPIK1 · TOPIK2 · 기초 한국어</b> 로 나뉘고, 다시 <b>문법 · 1급 · 2급 · 읽기유형 · 듣기유형</b> 으로 걸러 볼 수 있습니다.</figcaption>
+      </figure>
+
+      <p>
+        개념카드는 <b>대분류 → 급수 → 개념</b> 순으로 정리돼 있습니다.
+        예) <code>1. 종결어미 → 1. 1급 → 습니다/읍니다</code>
+        카드마다 <b>개념 0/1 · 유형 0/3 · 학습 전</b> 처럼 진행도가 있고, 아래 <b>개념 CHECK ☆☆☆</b> 로 확인 문제를 풉니다.
+      </p>
+
+      <div class="note ok">
+        <span class="lbl">수업 밖 자율학습으로 연결하세요</span>
+        <p>
+          과제로 낸 범위와 <b>같은 단원의 개념카드</b>를 함께 안내하면, 틀린 학생이 스스로 보충할 경로가 생깁니다.
+          TOPIK 급수별로 나뉘어 있어 <b>수준이 다른 학생에게 각각 다른 급수를</b> 안내하기도 쉽습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════ 11 ══════════ -->
+    <section class="doc" id="s11">
+      <div class="sec-h"><span class="sec-n">11</span><h2>자주 겪는 상황</h2></div>
+
+      <div class="tw">
+        <table>
+          <thead><tr><th style="width:38%">상황</th><th>조치</th></tr></thead>
+          <tbody>
+            <tr><td>로그인이 안 된다</td><td>주소 앞이 <code>admin</code> 인지(학생용 <code>app</code> 아님), 끝에 <b>/swu</b> 가 붙었는지 확인. 그래도 안 되면 교수·학습센터에 <b>비밀번호 초기화</b> 요청</td></tr>
+            <tr><td>사이드바에 <b>한국어</b>가 없다</td><td>미계약 과목이거나 내 담당 과목에 한국어가 없는 경우. <span class="path">운영 → 교수자 관리</span> 확인 후 교수·학습센터 문의</td></tr>
+            <tr><td>Step 2가 회색으로 안 열린다</td><td>Step 1에서 <b>단원을 아직 체크하지 않은</b> 상태입니다. 트리를 펼쳐 체크하세요</td></tr>
+            <tr><td>학생이 "과제가 안 보인다"고 한다</td><td>① 그 학생이 <b>강의 학생 명단</b>에 있는지 ② <b>일정에 날짜가 저장</b>됐는지 순서로 확인</td></tr>
+            <tr><td><span class="ui g">추가</span> 를 눌러도 학습지가 안 붙는다</td><td>왼쪽에서 <b>날짜를 체크하지 않았습니다.</b> 날짜 먼저 고르세요</td></tr>
+            <tr><td>하루만 내려 했는데 여러 날에 붙었다</td><td>여러 날짜가 체크된 상태였습니다. 필요 없는 날의 <span style="color:var(--red);font-weight:600">삭제</span> 로 빼고 저장</td></tr>
+            <tr><td>사후 학습지에 같은 문제가 나왔다</td><td><b>기존 출제 문제 제외</b>를 켜지 않은 경우입니다. 다시 만들 때 체크하세요</td></tr>
+            <tr><td>문제가 너무 어렵다/쉽다</td><td>Step 3의 <b>난이도 막대</b>를 보고 <b>이전 단계</b>에서 난이도 비율을 조정</td></tr>
+            <tr><td>종이로 나눠 주고 싶다</td><td>내 학습지 목록에서 <span class="ui p">↓ 워드 다운로드</span></td></tr>
+            <tr><td>학생 수준 차이가 크다</td><td>TOPIK 급수별로 <b>학습지를 따로</b> 만들고, <b>강의도 수준별로</b> 나눠 각각 배포</td></tr>
+            <tr><td>학생이 계속 안 한다</td><td>학습 분석의 <b>WORST 3</b>·<b>최근 학습일</b>로 대상을 찾아 <span class="path">메시지</span> 발송</td></tr>
+            <tr><td>다른 교수님과 같이 보고 싶다</td><td>강의 만들 때 <b>참여교수 선택</b>에 추가. 그 교수님의 <b>참여 강의</b> 탭에 나타납니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ══════════ 12 ══════════ -->
+    <section class="doc" id="s12">
+      <div class="sec-h"><span class="sec-n">12</span><h2>체크리스트</h2></div>
+
+      <h4>학습지를 만들 때</h4>
+      <ul class="check">
+        <li>출제 범위(단원·유형)가 <b>수업에서 다룬 범위</b>와 맞는가</li>
+        <li><b>문제 수</b>가 학생이 감당할 분량인가</li>
+        <li><b>난이도 막대</b>를 확인했는가 <span class="opt">— Step 3 학습지 요약</span></li>
+        <li>사후 학습지라면 <b>기존 출제 문제 제외</b>를 켰는가</li>
+        <li><b>학습지명</b>을 주차 + 범위로 지었는가 <span class="opt">— 학생 화면에 그대로 보입니다</span></li>
+      </ul>
+
+      <h4>강의를 만들고 배포할 때</h4>
+      <ul class="check">
+        <li>강의 카드의 <b>학생수</b>가 실제 명단과 일치하는가</li>
+        <li>일정에서 <b>날짜를 먼저 체크</b>하고 학습지를 추가했는가</li>
+        <li>의도한 날짜에만 붙었는지 확인하고 <b>저장</b>했는가</li>
+        <li>학생에게 <b>"홈 → 일정 → 문제 풀기"</b> 경로를 안내했는가</li>
+        <li>마감 전에 <b>학습한 학생 수</b>를 확인했는가</li>
+      </ul>
+
+      <div class="note ok">
+        <span class="lbl">한 줄 요약</span>
+        <p>
+          <b>내 학습지에서 만들고 → 강의 관리에서 학생을 묶고 → 일정 관리에서 날짜에 붙인다.</b>
+          학생은 홈 일정에서 바로 풀고, 결과는 학습 분석에 쌓입니다.
+        </p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  서울여자대학교 교수·학습센터 × 풀리캠퍼스 · 2026학년도 AI 맞춤형 학습 프로그램
+</footer>
+
+<div id="lb"><img src="" alt=""></div>
+
+<script>
+// 아직 없는 스크린샷은 파일명 안내 플레이스홀더로 대체
+(function () {
+  function swap(img) {
+    var d = document.createElement('div');
+    d.className = 'ph';
+    d.innerHTML =
+      '<b>스크린샷 준비 중</b>' +
+      '<code>' + img.getAttribute('src') + '</code>' +
+      '<span>' + (img.alt || '') + '</span>';
+    img.replaceWith(d);
+  }
+  document.querySelectorAll('figure img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) swap(img);
+    else img.addEventListener('error', function () { swap(img); });
+  });
+})();
+
+// 목차 스크롤 스파이
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function sync() {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+})();
+
+// 이미지 확대
+(function () {
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('figure img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', function () { lb.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+})();
+</script>
+
+<!--
+────────────────────────────────────────────────────────────
+개인정보 마스킹 내역 (Netlify 공개 배포용 — 원본으로 되돌리지 말 것)
+────────────────────────────────────────────────────────────
+01-worksheet-list.png  출제자 실명 8행          → 교수자 A
+09-course-create.png   참여교수 실명 2명        → 교수자 A · 교수자 B
+                       학생 실명 2명            → 학생 A · 학생 B
+11-course-dash.png     학번 2개                 → 20250001 · 20250002
+13-schedule-empty.png  학번 2개                 → 20250001 · 20250002
+15-schedule-add.png    출제자 실명 8행          → 교수자 A
+16-schedule-picked.png 출제자 실명 8행          → 교수자 A
+17-schedule-done.png   학번 2개                 → 20250001 · 20250002
+유지한 것 — 「서울여대 관리자」(역할명), 학과명, 학습지명, 강의명.
+
+확인이 필요한 항목 (실제 동작 확인 후 본문 수정 요망)
+────────────────────────────────────────────────────────────
+1. 4장 「난이도 비율」 — 고른 난이도를 중심으로 뽑는다고 서술.
+   ⓘ 툴팁 원문과 「난이도 설정」 버튼의 실제 동작 미확인.
+2. 4장 「기존 출제 문제 제외」 — ⓘ 툴팁 원문 미확인. 동작 서술은 추정.
+   사전·사후 활용 권장은 이 추정에 기반함.
+3. 5장 「새 문제 추가」 탭 — 화면 미확인. 범위 내 다른 문제를 찾는 기능으로 서술.
+4. 5장 「문제만 보기」 드롭다운 — 다른 선택지 미확인.
+5. 7장 「이메일로 일괄 선택」 — 화면 미확인. 붙여넣기 방식으로 서술.
+6. 8장 「조회 과목 설정」·「평가 포함」 토글 — 동작 서술은 추정.
+7. 9장 「개념자료실」 탭 — 풀리캠퍼스 기본 콘텐츠로 서술. 화면 미확인.
+8. 2장 ⋮ 메뉴, 7장 강의 카드 ⋮ 메뉴 — 실제 항목 미확인.
+9. 학습지 일정에 마감 시각 개념이 있는지 미확인 (날짜 단위로만 확인됨).
+────────────────────────────────────────────────────────────
+-->
+
+</body>
+</html>
