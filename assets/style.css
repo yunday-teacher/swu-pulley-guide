@@ -225,7 +225,19 @@ figure {
   border: 1px solid var(--border); border-radius: var(--radius);
   overflow: hidden; box-shadow: var(--shadow-sm);
 }
-figure img { display: block; width: 100%; height: auto; cursor: zoom-in; background: #fafbfc; }
+/* 원본보다 크게 늘리지 않는다 — 작은 캡처가 흐려지는 것을 막는다.
+   큰 캡처는 max-width 로 본문 폭에 맞춰 줄어든다. */
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  cursor: zoom-in;
+  background: #fafbfc;
+}
+/* 원본이 본문 폭보다 작을 때 좌우 여백을 채워 카드가 비어 보이지 않게 */
+figure { display: flex; flex-direction: column; }
+figure img { align-self: center; }
 figcaption {
   padding: 11px 16px; border-top: 1px solid var(--border);
   font-size: 13.5px; color: var(--text-sub); background: #fbfcfd;
