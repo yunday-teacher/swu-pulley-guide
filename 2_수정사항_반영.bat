@@ -13,12 +13,23 @@ echo.
 pause
 echo.
 
-echo [1/2] 변경된 파일 확인...
+echo [1/3] 학생 단독 버전(student.html) 다시 만들기...
+python build_student.py
+if errorlevel 1 (
+  echo.
+  echo *** student.html 생성 실패. 위 메시지를 확인하세요.
+  echo.
+  pause
+  exit /b 1
+)
+echo.
+
+echo [2/3] 변경된 파일 확인...
 git add -A
 git status --short
 echo.
 
-echo [2/2] 업로드...
+echo [3/3] 업로드...
 git -c user.email="yunday@pulleymath.com" -c user.name="yunday-teacher" commit -m "매뉴얼 수정"
 git push
 if errorlevel 1 (
